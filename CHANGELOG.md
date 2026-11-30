@@ -11,6 +11,9 @@
   asks Windows which rows are filter interfaces and never counts them, leaves rows that are neither hardware nor
   have a connector out of the automatic choice, and drops the filter rows from the list in Settings › General › Ping
   (#968, #169, #636, reports by [gaoshuo19980828](https://github.com/gaoshuo19980828) and others).
+- Now Playing: an **Align** option, as the Clock has. **Center** puts the cover with the track, a shorter progress
+  bar, and the buttons with a shorter volume row in the middle of the card. **Start** (the default) keeps today's
+  layout (#987, [chareca](https://github.com/chareca)).
 
 ## 0.10.3 — 2026-11-30
 
